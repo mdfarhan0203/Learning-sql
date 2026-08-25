@@ -33,3 +33,11 @@ select name from employees where salary = (select Max(salary) from employees)
 
 -- 4)list out all the employee names whose designation is Admin
 SELECT * from employees where designation ="ADMIN";
+
+
+-- 2- Find the Nth highest salary.
+-- LIMIT 1 OFFSET N-1 3-1 = 2 // third hisgest 
+SELECT DISTINCT Salary
+FROM Employees
+ORDER BY Salary DESC
+LIMIT 1 OFFSET 2;
